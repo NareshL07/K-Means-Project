@@ -16,7 +16,7 @@ pip install numpy matplotlib scikit-learn
 Usage:
 python kmeans_project.py
 
-Deliverable 2: Elbow Method Analysis
+#Elbow Method Analysis
 The elbow method was used to determine the optimal number of clusters (k). Inertia values were calculated for k=2 through k=7:
 
 k=2: Custom Inertia=4852.30, sklearn Inertia=4851.95
@@ -28,7 +28,7 @@ k=7: Custom Inertia=1215.76, sklearn Inertia=1215.12
 
 Optimal k=4 was selected because it represents the "elbow point" where the rate of inertia reduction significantly decreases. The reduction from k=3 to k=4 is 38.3%, while the reduction from k=4 to k=5 is only 17.3%. This diminishing return indicates that k=4 provides the best trade-off between model complexity and explanatory power. This selection aligns with the ground truth of 4 clusters used to generate the synthetic dataset.
 
-Deliverable 3: Visualization Description
+#Visualization Description
 The program generates four visualizations:
 1. Original Dataset: Shows the synthetic 2D data with true cluster labels (for reference only)
 2. Elbow Method Plot: Displays inertia values for k=2 to k=7 with a vertical line marking the optimal k=4
@@ -37,7 +37,7 @@ The program generates four visualizations:
 
 Both implementations produce visually identical cluster assignments, confirming the correctness of the scratch implementation.
 
-Deliverable 4: Implementation Comparison
+#Implementation Comparison
 Metric                Custom Implementation   scikit-learn   Difference
 Inertia               1842.3745              1841.9872      0.021%
 Centroid 1 (x,y)      [1.2452, -9.8763]      [1.2471, -9.8732]  0.0035
